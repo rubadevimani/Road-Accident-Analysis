@@ -1,5 +1,5 @@
 #🚦 Road-Accident-Analysis Dashboard
-![Road Accident Dashboard Preview] (<img width="1168" height="551" alt="roadaccident" src="https://github.com/user-attachments/assets/9d0f09c3-662f-4e61-9735-8e0970d071f9" />
+<img width="1168" height="551" alt="roadaccident" src="https://github.com/user-attachments/assets/9d0f09c3-662f-4e61-9735-8e0970d071f9" />
 An interactive **Excel dashboard** designed to analyze **road accident trends for 2021 and 2022**.  
 It highlights **key casualty statistics**, identifies risk factors such as **road type, surface, and area**, and provides actionable insights for improving **traffic safety and policy decisions**.  
 Built with **Pivot Charts and dynamic slicers** for seamless data exploration.  
